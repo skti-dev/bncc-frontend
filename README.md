@@ -93,7 +93,7 @@ constants/    # endereço da API e cores
 
 ## Licença
 
-Distribuído sob a licença MIT. Veja [LICENSE](LICENSE).
+Código sob a licença MIT. Veja [`LICENSE`](LICENSE).
 
 ---
 
