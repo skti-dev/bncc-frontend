@@ -93,7 +93,7 @@ constants/    # endereço da API e cores
 
 ## Licença
 
-A licença deste projeto está sendo definida com os coautores. Por enquanto não há arquivo `LICENSE`.
+Distribuído sob a licença MIT. Veja [LICENSE](LICENSE).
 
 ---
 
