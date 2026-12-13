@@ -1,407 +1,100 @@
-# 📚 BNCC App - Questionários Educacionais
+# BNCC App
 
-> **Aplicativo móvel gamificado para questionários educacionais baseados na Base Nacional Comum Curricular (BNCC)**
+App de questionários de Português, Matemática e Ciências alinhados à BNCC, com histórico de resultados, feito com React Native e Expo.
 
+![Expo 54](https://img.shields.io/badge/Expo-54-000020?logo=expo&logoColor=white)
+![React Native 0.81](https://img.shields.io/badge/React_Native-0.81-61dafb?logo=react&logoColor=black)
+![TypeScript 5.9](https://img.shields.io/badge/TypeScript-5.9-3178c6?logo=typescript&logoColor=white)
 
+<img src="docs/images/inicio.jpg" width="320" alt="Tela inicial do app com os botões de Português, Matemática e Ciências">
 
+[Ver outros projetos no hub](https://skti-dev.github.io/portfolio-vue-3/)
 
-## 📱 Screenshots
+## Sobre
 
-![Imagem do WhatsApp de 2025-10-12 à(s) 20 45 22_1631eb31](https://github.com/user-attachments/assets/8c02bd29-4787-4fa0-ba7f-b86e10cfb14b)
-![Imagem do WhatsApp de 2025-10-12 à(s) 20 45 22_aed18bc2](https://github.com/user-attachments/assets/5e7df8ab-9cab-45c4-888e-c491d05a3607)
-![IMG-20251012-WA0009](https://github.com/user-attachments/assets/c2ae3ee3-0ff1-40d8-a864-93833fc5acce)
-![IMG-20251012-WA0011](https://github.com/user-attachments/assets/9e1afd05-f133-4dfd-8ee2-0691bca328a9)
-![IMG-20251012-WA0012](https://github.com/user-attachments/assets/0acfdff1-cbcd-4998-83fc-42146735e820)
-![IMG-20251012-WA0013](https://github.com/user-attachments/assets/96321ccd-6098-49fa-a214-263df61c3446)
-![IMG-20251012-WA0014](https://github.com/user-attachments/assets/0adbe71c-225b-4f8d-9458-6b1ec51aeed1)
-![Imagem do WhatsApp de 2025-10-12 à(s) 20 45 21_aad0fd7f](https://github.com/user-attachments/assets/4a44ea8a-92d9-424a-b606-2637b9e72d53)
+Aplicativo para estudantes responderem questionários e acompanharem o desempenho. Faz parte de um conjunto com a API [bncc-backend](https://github.com/skti-dev/bncc-backend) e o [gerador de questões](https://github.com/skti-dev/question-generator). Para entrar é preciso ter um usuário cadastrado no banco da API; não há cadastro pelo app.
 
+| Facilidade de uso | Status |
+|---|---|
+| Baixa e instala | Funcional |
 
-[![Made with Expo](https://img.shields.io/badge/Made%20with-Expo-1C1E24?style=for-the-badge&logo=expo&logoColor=white)](https://expo.dev/)
-[![React Native](https://img.shields.io/badge/React_Native-0.81.4-61DAFB?style=for-the-badge&logo=react&logoColor=white)](https://reactnative.dev/)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5.9.2-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-](https://www.typescriptlang.org/)
+## Funcionalidades
 
----
+- Login com e-mail e senha, mantido no aparelho.
+- Questionários por disciplina, filtrados pelo ano escolar do usuário e em ordem embaralhada.
+- Questões com imagem de apoio, quando houver.
+- Confirmação e resumo com o gabarito ao final.
+- Histórico de resultados com rolagem contínua e atualização ao puxar.
+- Detalhe de cada resultado, comparando a resposta dada com o gabarito.
 
-## 🎯 Sobre o Projeto
+## Imagens
 
-O **BNCC App** é uma aplicação mobile desenvolvida em React Native/Expo que oferece uma experiência gamificada para estudantes realizarem questionários educacionais. O app é baseado na Base Nacional Comum Curricular e abrange as principais disciplinas do ensino fundamental.
+| Login | Questão |
+|---|---|
+| <img src="docs/images/login.jpg" width="280" alt="Tela de login"> | <img src="docs/images/questao.jpg" width="280" alt="Questão de matemática com quatro alternativas"> |
+| **Confirmação** | **Resumo** |
+| <img src="docs/images/finalizar.jpg" width="280" alt="Confirmação antes de finalizar o questionário"> | <img src="docs/images/resumo.jpg" width="280" alt="Resumo com acertos e gabarito"> |
+| **Meus resultados** | **Detalhes** |
+| <img src="docs/images/resultados.jpg" width="280" alt="Lista de resultados anteriores"> | <img src="docs/images/detalhes.jpg" width="280" alt="Detalhes de um resultado, questão por questão"> |
+| **Gabarito** | |
+| <img src="docs/images/gabarito.jpg" width="280" alt="Questão completa com a resposta dada e o gabarito"> | |
 
-### ✨ Características Principais
+## Como usar
 
-- 🎮 **Interface Gamificada** - Visual atrativo com elementos lúdicos
-- 📱 **Cross-Platform** - Funciona em iOS e Android
-- 🎨 **Temas por Disciplina** - Cores específicas para cada matéria
-- 🔐 **Sistema de Autenticação** - Login seguro com persistência
-- 📊 **Resultados Detalhados** - Análise completa do desempenho
-- 🖼️ **Suporte a Imagens** - Questões com apoio visual
-- 🔄 **Sincronização em Tempo Real** - Dados sempre atualizados
+### Rodar localmente
 
----
-
-## 🚀 Funcionalidades
-
-### 📝 Questionários Inteligentes
-
-- Questões filtradas por disciplina e ano escolar
-- Suporte a imagens e formatação de texto
-- Processamento de quebras de linha (`\n`)
-- Embaralhamento automático das questões
-- Interface responsiva e intuitiva
-
-### 🎯 Disciplinas Disponíveis
-
-- **🇧🇷 Língua Portuguesa (LP)** - Cor temática: Azul
-- **🔢 Matemática (MA)** - Cor temática: Verde
-- **🔬 Ciências (CI)** - Cor temática: Roxo
-
-### 📊 Sistema de Resultados
-
-- **Meus Resultados** - Histórico completo de questionários
-- **Detalhes por Resultado** - Análise questão por questão
-- **Estatísticas Visuais** - Pontuação, percentual e acertos
-- **Paginação Inteligente** - Carregamento otimizado
-- **Pull-to-Refresh** - Atualização por deslize
-
-### 🔍 Visualização de Questões
-
-- **Modal Detalhado** - Questão completa com gabarito
-- **Comparação Visual** - Resposta do usuário vs. gabarito
-- **Indicadores Coloridos** - Status de acerto/erro
-- **Imagens Responsivas** - Suporte completo a mídia
-
----
-
-## 🏗️ Arquitetura
-
-### 📂 Estrutura do Projeto
-
-```
-bncc-app/
-├── app/                          # Telas da aplicação (Expo Router)
-│   ├── (tabs)/                   # Navegação por abas
-│   │   ├── index.tsx            # Tela inicial (Home)
-│   │   ├── resultados.tsx       # Meus Resultados
-│   │   └── _layout.tsx          # Layout das abas
-│   ├── resultado-detalhes/      # Tela de detalhes
-│   │   └── [id].tsx            # Detalhes do resultado
-│   ├── login.tsx               # Tela de login
-│   ├── questoes.tsx            # Questionários
-│   └── _layout.tsx             # Layout raiz
-├── components/                  # Componentes reutilizáveis
-│   ├── questoes/               # Componentes modulares
-│   │   ├── LoadingScreen.tsx   # Tela de carregamento
-│   │   ├── ConfirmationScreen.tsx # Confirmação de envio
-│   │   ├── SummaryScreen.tsx   # Resumo de respostas
-│   │   ├── QuestionHeader.tsx  # Cabeçalho da questão
-│   │   ├── QuestionCard.tsx    # Card da questão
-│   │   └── NavigationButtons.tsx # Botões de navegação
-│   └── ui/                     # Componentes de UI
-├── services/                   # Serviços de API
-│   ├── api.ts                 # Cliente HTTP base
-│   ├── questionsApi.ts        # API de questões
-│   └── resultsApi.ts          # API de resultados
-├── contexts/                   # Contextos React
-│   └── AuthContext.tsx        # Contexto de autenticação
-├── constants/                  # Constantes da aplicação
-│   └── theme.ts               # Cores e temas
-└── hooks/                     # Hooks personalizados
-    ├── use-discipline-theme.ts # Hook de temas por disciplina
-    └── use-color-scheme.ts    # Hook de esquema de cores
-```
-
-### 🔧 Tecnologias Utilizadas
-
-#### Frontend
-
-- **React Native 0.81.4** - Framework para desenvolvimento mobile
-- **Expo ~54.0.13** - Plataforma de desenvolvimento
-- **TypeScript 5.9.2** - Tipagem estática
-- **Expo Router 6.0.11** - Navegação declarativa
-
-#### Navegação & UI
-
-- **@react-navigation/native** - Sistema de navegação
-- **@react-navigation/bottom-tabs** - Navegação por abas
-- **expo-haptics** - Feedback tátil
-- **expo-status-bar** - Gerenciamento da status bar
-
-#### Estado & Dados
-
-- **React Context API** - Gerenciamento de estado global
-- **AsyncStorage** - Persistência local
-- **Axios 1.12.2** - Cliente HTTP
-- **React Hooks** - Gerenciamento de estado local
-
-#### Desenvolvimento
-
-- **ESLint** - Linting de código
-- **Expo CLI** - Ferramentas de desenvolvimento
-- **Metro** - Bundler React Native
-
----
-
-## 🛠️ Instalação e Configuração
-
-### 📋 Pré-requisitos
-
-- **Node.js** 18+
-- **npm** ou **yarn**
-- **Expo CLI**: `npm install -g @expo/cli`
-- **Simulador iOS** (macOS) ou **Android Studio** (Windows/macOS/Linux)
-
-### ⚡ Instalação Rápida
+Requisitos: [Node.js](https://nodejs.org/) 20.19 ou mais novo, npm e o app Expo Go ou um emulador Android/iOS.
 
 ```bash
-# 1. Clone o repositório
 git clone https://github.com/skti-dev/bncc-frontend.git
 cd bncc-frontend
-
-# 2. Instale as dependências
 npm install
-
-# 3. Configure as variáveis de ambiente
-cp .env.example .env
-# Edite o arquivo .env com suas configurações
-
-# 4. Inicie o servidor de desenvolvimento
 npm start
 ```
 
-### 📱 Executando no Dispositivo
+Leia o QR code com o Expo Go ou tecle `a` (Android), `i` (iOS) ou `w` (web) no terminal.
 
-```bash
-# Android
-npm run android
+| Comando | O que faz |
+|---|---|
+| `npm start` | Servidor do Expo |
+| `npm run android` | Abre no Android |
+| `npm run ios` | Abre no iOS (só em macOS) |
+| `npm run web` | Abre no navegador |
+| `npm run lint` | Lint do código |
 
-# iOS (apenas macOS)
-npm run ios
+## Configuração
 
-# Web
-npm run web
+Não é preciso configurar variáveis: o app usa o endereço da API definido em [`constants/api.ts`](constants/api.ts). Para usar a sua API, edite esse arquivo. O `.env.example` traz `API_URL`, mas o Expo só repassa ao app variáveis com o prefixo `EXPO_PUBLIC_`, então um `.env` com `API_URL` não tem efeito.
+
+A API só aceita chamadas de navegador vindas das origens liberadas no CORS; para testar a versão web contra a sua API, inclua o endereço local nessa lista.
+
+## Stack
+
+- [Expo](https://expo.dev/) 54 e [React Native](https://reactnative.dev/) 0.81
+- Expo Router
+- TypeScript
+- Axios e AsyncStorage
+
+## Estrutura
+
+```
+app/          # telas (Expo Router): login, abas, questões e detalhes
+components/   # componentes dos questionários e de interface
+services/     # chamadas à API
+contexts/     # autenticação
+hooks/        # tema por disciplina
+constants/    # endereço da API e cores
 ```
 
-### 🔧 Comandos Disponíveis
+## Créditos e avisos
 
-```bash
-npm start          # Inicia o servidor Expo
-npm run reset-project  # Reset do projeto
-npm run lint       # Executa o linting
-npm run android    # Executa no Android
-npm run ios        # Executa no iOS  
-npm run web        # Executa no navegador
-```
+- Projeto escolar feito em grupo na organização [projcdv1-cmd](https://github.com/projcdv1-cmd). Este repositório é um fork de [projcdv1-cmd/bncc-frontend](https://github.com/projcdv1-cmd/bncc-frontend).
+- Habilidades: [Base Nacional Comum Curricular](https://basenacionalcomum.mec.gov.br/) (MEC). Projeto independente, sem vínculo com o MEC.
+
+## Licença
+
+A licença deste projeto está sendo definida com os coautores. Por enquanto não há arquivo `LICENSE`.
 
 ---
 
-## 🌐 API Integration
-
-### 🔗 Endpoints Principais
-
-#### Autenticação
-
-```typescript
-POST /login
-Body: { email: string, password: string }
-Response: { user: User, token: string }
-```
-
-#### Questões
-
-```typescript
-GET /questoes?page=1&disciplina=LP&ano=4&shuffle=true
-Response: { data: Question[], total: number, hasNext: boolean }
-
-GET /questoes/:id
-Response: Question
-```
-
-#### Resultados
-
-```typescript
-PUT /resultados
-Body: { disciplina, ano, email, respostas, pontuacao, total_questoes }
-
-GET /resultados?page=1&email=user@email.com
-Response: { data: MeuResultado[], total: number }
-
-GET /resultados/:id
-Response: ResultadoDetalhado
-```
-
-### 🔒 Autenticação
-
-O app utiliza token-based authentication com:
-
-- **AsyncStorage** para persistência do token
-- **Interceptors Axios** para injeção automática
-- **Auto-logout** em caso de token expirado
-- **Context API** para estado global de autenticação
-
----
-
-## 🎨 Design System
-
-### 🎨 Componentes Estilizados
-
-- **Cards Gamificados** - Sombras, bordas arredondadas, cores vibrantes
-- **Botões Interativos** - Estados hover, pressed, disabled
-- **Indicadores Visuais** - Badges, progress bars, status icons
-- **Layout Responsivo** - Adaptação automática a diferentes telas
-
----
-
-## 📊 Funcionalidades Detalhadas
-
-### 🎯 Sistema de Questionários
-
-#### Fluxo do Usuário
-
-1. **Seleção** - Escolha disciplina e ano
-2. **Carregamento** - Busca questões da API
-3. **Resposta** - Interface intuitiva por questão
-4. **Navegação** - Avançar/Voltar entre questões
-5. **Revisão** - Resumo antes do envio
-6. **Confirmação** - Submissão com feedback
-7. **Resultado** - Redirecionamento para resultados
-
-#### Recursos Avançados
-
-- **Embaralhamento** - Questões em ordem aleatória
-- **Persistência** - Respostas salvas localmente
-- **Validação** - Verificação antes do envio
-- **Feedback Tátil** - Vibração em interações
-- **Estados de Loading** - UX fluida
-
-### 📈 Sistema de Resultados
-
-#### Meus Resultados
-
-- **Lista Paginada** - Performance otimizada
-- **Filtros** - Por disciplina, data, performance
-- **Estatísticas** - Cards com métricas visuais
-- **Pull-to-Refresh** - Atualização manual
-- **Infinite Scroll** - Carregamento sob demanda
-
-#### Detalhes do Resultado
-
-- **Visão Geral** - Header com estatísticas principais
-- **Lista de Respostas** - Status visual por questão
-- **Análise Individual** - Comparação resposta vs gabarito
-- **Modal de Questão** - Questão completa com imagem
-
----
-
-## 🔧 Configuração Avançada
-
-### 🌍 Variáveis de Ambiente
-
-```bash
-# .env
-API_URL=
-```
-
-### 🔒 Configuração de Segurança
-
-- **HTTPS Only** - Todas as requisições via HTTPS
-- **Token Validation** - Verificação automática de expiração
-- **Secure Storage** - AsyncStorage com encriptação
-- **Input Sanitization** - Validação de dados de entrada
-
----
-
-## 🧪 Testes e Qualidade
-
-### 📏 Linting e Formatação
-
-```bash
-# Executar linting
-npm run lint
-
-# Verificação de tipos TypeScript
-npx tsc --noEmit
-```
-
-### 🎯 Boas Práticas Implementadas
-
-- **TypeScript Strict Mode** - Tipagem rigorosa
-- **Component Modularity** - Componentes reutilizáveis
-- **Custom Hooks** - Lógica compartilhada
-- **Error Boundaries** - Tratamento de erros
-- **Performance Optimization** - useCallback, useMemo
-- **Accessibility** - Suporte a leitores de tela
-
----
-
-## 🚀 Deploy e Distribuição
-
-### 📱 Build para Produção
-
-```bash
-# Build Android
-expo build:android
-
-# Build iOS  
-expo build:ios
-
-# Build Web
-expo build:web
-```
-
-### 🌐 Expo Application Services (EAS)
-
-```bash
-# Instalar EAS CLI
-npm install -g eas-cli
-
-# Configurar EAS
-eas build:configure
-
-# Build de produção
-eas build --platform all
-```
-
----
-
-## 🤝 Contribuição
-
-### 📝 Como Contribuir
-
-1. **Fork** o repositório
-2. **Crie** uma branch: `git checkout -b feature/nova-funcionalidade`
-3. **Commit** suas mudanças: `git commit -m 'Adiciona nova funcionalidade'`
-4. **Push** para a branch: `git push origin feature/nova-funcionalidade`
-5. **Abra** um Pull Request
-
-### 🐛 Reportando Bugs
-
-Ao reportar bugs, inclua:
-
-- **Descrição** clara do problema
-- **Passos** para reproduzir
-- **Screenshots** se aplicável
-- **Informações** do dispositivo/ambiente
-
----
-
-
-
-## 👨‍💻 Autor
-
-**Augusto Seabra**
-
-- 📧 Email: [augusto.t.seabra79@gmail.com](mailto:augusto.t.seabra79@gmail.com)
-- 💼 LinkedIn: [/in/augusto-seabra-desenvolvedor](https://linkedin.com/in/augusto-seabra-desenvolvedor)
-- 🐙 GitHub: [@skti-dev
-  ](https://github.com/skti-dev)
-
----
-
-<div align="center">
-
-**Desenvolvido com ❤️ por Augusto Seabra**
-
-[⬆ Voltar ao topo](#-bncc-app---questionários-educacionais)
-
-</div>
+Feito por [Augusto Seabra](https://github.com/skti-dev) · parte do [hub de projetos](https://skti-dev.github.io/portfolio-vue-3/)
